@@ -57,6 +57,9 @@ Verdict: A beats every other candidate pairwise on the brief's ordered
 criteria -- most concrete observation, strongest sting, most quotable.
 """
 
+# Note: no human has set foot on the Moon since Apollo 17 (December 1972),
+# so the 140-char gate is the only limit the line must clear -- it clears it at 108.
+
 import os
 
 LINE = (
